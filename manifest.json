@@ -1,0 +1,9 @@
+{
+  "id": "plugin-grouper",
+  "name": "! My Plugins",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Group your personal plugins and access their settings in one centralized location.",
+  "author": "",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,105 @@
+/* Plugin Grouper Styles */
+
+.plugin-grouper-settings {
+  max-width: 800px;
+}
+
+.plugin-grouper-empty {
+  color: var(--text-muted);
+  font-style: italic;
+  margin: 1em 0;
+}
+
+.plugin-grouper-section {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  margin-bottom: 0.5em;
+  overflow: hidden;
+}
+
+.plugin-grouper-section.plugin-grouper-missing {
+  opacity: 0.6;
+}
+
+.plugin-grouper-header {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  background-color: var(--background-secondary);
+  cursor: pointer;
+  user-select: none;
+}
+
+.plugin-grouper-header:hover {
+  background-color: var(--background-secondary-alt);
+}
+
+.plugin-grouper-expand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+  color: var(--text-muted);
+}
+
+.plugin-grouper-name {
+  flex: 1;
+  font-weight: 500;
+}
+
+.plugin-grouper-remove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.plugin-grouper-remove:hover {
+  background-color: var(--background-modifier-hover);
+  color: var(--text-error);
+}
+
+.plugin-grouper-content {
+  padding: 12px 16px;
+  border-top: 1px solid var(--background-modifier-border);
+  background-color: var(--background-primary);
+}
+
+.plugin-grouper-embedded {
+  /* Reset some styles that might interfere */
+}
+
+.plugin-grouper-embedded .setting-item {
+  border-top: none;
+  padding-top: 0.75em;
+}
+
+.plugin-grouper-embedded .setting-item:first-child {
+  padding-top: 0;
+}
+
+.plugin-grouper-notice {
+  color: var(--text-muted);
+  font-style: italic;
+  margin: 0;
+}
+
+.plugin-grouper-error {
+  color: var(--text-error);
+  margin-bottom: 0.5em;
+}
+
+.plugin-grouper-link {
+  color: var(--text-accent);
+  cursor: pointer;
+}
+
+.plugin-grouper-link:hover {
+  text-decoration: underline;
+}
